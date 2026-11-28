@@ -1,8 +1,8 @@
 {
-  "apk_version": 124,
-  "apk_name": "2.97",
-  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v2.97.apk",
+  "apk_version": 125,
+  "apk_name": "2.98",
+  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v2.98.apk",
   "ui_version": 68,
   "ui_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/ui/ui_68.zip",
-  "notes": "v2.97 اختبار cluster_manager — فحص وصول الخدمة"
+  "notes": "v2.98 FDBus reader — Touch-to-Lock بدون باتش. تجربة أولى."
 }
