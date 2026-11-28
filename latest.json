@@ -1,8 +1,8 @@
 {
-  "apk_version": 121,
-  "apk_name": "2.94",
-  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v2.94.apk",
+  "apk_version": 122,
+  "apk_name": "2.95",
+  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v2.95.apk",
   "ui_version": 68,
   "ui_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/ui/ui_68.zip",
-  "notes": "v2.94 اختبار: تحميل مكتبات FDBus (probe). لا تغييرات في الواجهة."
+  "notes": "v2.95 اختبار FDBus — 7 مكتبات كاملة. لا تغييرات في الواجهة."
 }
