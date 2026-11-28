@@ -1,8 +1,8 @@
 {
-  "apk_version": 119,
-  "apk_name": "2.92",
-  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v2.92.apk",
+  "apk_version": 120,
+  "apk_name": "2.93",
+  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v2.93.apk",
   "ui_version": 68,
   "ui_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/ui/ui_68.zip",
-  "notes": "v2.92 UI 68: 🔒 إعداد جديد في المركبة — قفل الأبواب أثناء تشغيل المركبة (يعمل عندما السيارة في P والمفتاح يخرج)."
+  "notes": "v2.93: إصلاح فحص الجير (قبول 2 و 3 كـ P) + سجل تشخيصي مفصّل."
 }
