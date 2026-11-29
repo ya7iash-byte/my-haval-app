@@ -1,8 +1,8 @@
 {
-  "apk_version": 127,
-  "apk_name": "3.00",
-  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v3.00.apk",
-  "ui_version": 68,
-  "ui_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/ui/ui_68.zip",
-  "notes": "v3.00 carData stub — إزالة androidx.lifecycle.y، 108 setters بسيطة."
+  "apk_version": 128,
+  "apk_name": "3.01",
+  "apk_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/releases/My_Haval_v3.01.apk",
+  "ui_version": 69,
+  "ui_url": "https://raw.githubusercontent.com/ya7iash-byte/my-haval-app/main/ui/ui_69.zip",
+  "notes": "v3.01 جميع التطبيقات — تبويب جديد في الإعدادات يعرض كل APKs حتى اللي هافال مخفيتها."
 }
